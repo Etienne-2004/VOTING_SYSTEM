@@ -1,0 +1,140 @@
+/* Custom Styles for Voting System */
+
+/* Announcement Bar */
+.announcement-bar {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Card Hover Effects */
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15) !important;
+}
+
+/* Candidate Card Selection */
+.candidate-card:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.candidate-card .form-check-input:checked ~ .form-check-label {
+    background-color: #e7f3ff;
+    border-radius: 5px;
+}
+
+/* Progress Bar */
+.progress {
+    background-color: #e9ecef;
+}
+
+.progress-bar {
+    background-color: #007bff;
+}
+
+/* Statistics Cards */
+.card.border-left-primary {
+    border-left: 4px solid #007bff !important;
+}
+
+.card.border-left-success {
+    border-left: 4px solid #28a745 !important;
+}
+
+.card.border-left-info {
+    border-left: 4px solid #17a2b8 !important;
+}
+
+.card.border-left-warning {
+    border-left: 4px solid #ffc107 !important;
+}
+
+/* Social Links */
+.social-links a {
+    transition: opacity 0.2s ease-in-out;
+}
+
+.social-links a:hover {
+    opacity: 0.8;
+}
+
+/* Table Styles */
+.table th {
+    border-top: none;
+    font-weight: 600;
+    background-color: #f8f9fa;
+}
+
+/* Button Styles */
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* Navbar Styles */
+.navbar-nav .nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: rgba(0,0,0,0.05);
+    border-radius: 4px;
+}
+
+/* Footer Styles */
+footer {
+    margin-top: auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar, .announcement-bar, footer, .btn {
+        display: none !important;
+    }
+    
+    .card {
+        border: 1px solid #000 !important;
+        box-shadow: none !important;
+    }
+}
+
+/* Custom Utilities */
+.text-gray-800 {
+    color: #5a5c69 !important;
+}
+
+.text-gray-300 {
+    color: #dddfeb !important;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007bff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
